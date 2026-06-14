@@ -169,39 +169,11 @@ I’m skilled in Python, SQL, Power BI, and DAX, with hands-on interest in Machi
 ## 📌 Featured Projects
 
 ### 🧠 Project Name 1
-🔗 [github.com/YOUR_USERNAME/repo-name](https://github.com/YOUR_USERNAME/repo-name)
+🔗 [github.com/munjajiingole7/Automobiledata-MLRegression](https://github.com/munjajiingole7/Automobiledata-MLRegression)
 
-One or two sentences describing what the project does and the problem it solves.
-Mention key techniques, challenges addressed, or results achieved.
+ML Model
 
 **Stack:** Tech1 · Tech2 · Tech3 · Tech4
-
----
-
-### 🏦 Project Name 2
-🔗 [github.com/YOUR_USERNAME/repo-name](https://github.com/YOUR_USERNAME/repo-name)
-
-Description of the second project — what it is, what problem it solves, and the approach used.
-
-**Stack:** Tech1 · Tech2 · Tech3
-
----
-
-### 🔐 Project Name 3
-🔗 [github.com/YOUR_USERNAME/repo-name](https://github.com/YOUR_USERNAME/repo-name)
-
-Description of the third project.
-
-**Stack:** Tech1 · Tech2 · Tech3
-
----
-
-### 📺 Project Name 4
-🔗 [github.com/YOUR_USERNAME/repo-name](https://github.com/YOUR_USERNAME/repo-name)
-
-Description of the fourth project.
-
-**Stack:** Tech1 · Tech2 · Tech3
 
 ---
 ## 📊 GitHub Stats
