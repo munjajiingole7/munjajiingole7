@@ -7,7 +7,7 @@
 <br>
 <br>
 
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=githubpages&logoColor=2F81F7" /></a>
+<a href="https://munjajiingole7.github.io/Munjaji-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=githubpages&logoColor=2F81F7" /></a>
 <a href="https://www.linkedin.com/in/munjaji-ingole-4469a821b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/munjajiingole7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="mailto:munjajiingole07@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -242,7 +242,7 @@ ML Model
 
 <div align="center">
 
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/View%20Full%20Portfolio%20%E2%86%92-2F81F7?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+<a href="https://munjajiingole7.github.io/Munjaji-Portfolio/"><img src="https://img.shields.io/badge/View%20Full%20Portfolio%20%E2%86%92-2F81F7?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 
 </div>
 
